@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Will You Be My Valentine?</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Step 1: Envelope -->
+    <div id="envelope-container">
+        <div class="envelope-wrapper">
+            <img src="image/envelope.png" alt="Envelope" id="envelope">
+            <div class="heart-emoji">💖</div>
+        </div>
+        <p>Click the envelope to open</p>
+    </div>
+
+    <!-- Step 2: Letter / Question -->
+    <div id="letter-container" class="hidden">
+        <div class="letter-window">
+            <img src="image/cat_heart.gif" alt="Cute Cat" class="cat-img" id="cat-img">
+            
+            <h1 id="question-text">Will You Be My Valentine?</h1>
+            
+            <div class="buttons" id="buttons-container">
+                <button id="yes-btn" class="btn">
+                    <img src="image/yes.png" alt="Yes">
+                </button>
+                <button id="no-btn" class="btn">
+                    <img src="image/no.png" alt="No">
+                </button>
+            </div>
+
+            <div id="result-container" class="hidden">
+                <img src="image/minecraft.png" alt="I knew it" class="result-img">
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
